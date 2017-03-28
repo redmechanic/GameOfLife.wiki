@@ -9,7 +9,7 @@
 
 ### Keyboard
  - `Enter` - Simulate one frame.
- - `S` - Save as .gol file.
- - `L` - Load .gol file.
+ - `S` - Save pattern.
+ - `L` - Load pattern.
  - `R` - Reset camera.
  - `N` - New grid.
