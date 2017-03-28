@@ -13,3 +13,4 @@
  - `L` - Load pattern.
  - `R` - Reset camera.
  - `N` - New grid.
+ - `G` - Toggle grid lines.
